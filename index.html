@@ -1,0 +1,1488 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOYEON YOO</title>
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+
+  <!-- TOP NAV -->
+  <header class="top-nav">
+    <a href="#home" class="nav-logo">SOYEON YOO</a>
+
+    <nav class="nav-menu">
+      <a href="#projects">Projects</a>
+      <a href="#information">Information</a>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <main id="home" class="page active">
+
+    <section class="showreel-section">
+      <video
+        class="showreel-video"
+        data-src="./assets/showreel.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      ></video>
+    </section>
+
+    <section class="intro-section content-section">
+      <h1 class="intro-text js-reveal-text">
+        The best ideas are the ones that never stop moving. Because change is a living force, so we are always W.I.P.
+      </h1>
+    </section>
+
+    <section class="projects-layout content-section">
+
+      <a href="#project-detail-01" class="project-card project-large">
+        <div class="project-image">
+          <img src="./assets/project-01.webp" alt="Invisible Line" />
+        </div>
+        <div class="project-text">
+          <h3>Invisible Line</h3>
+          <p>Bear encounter prevention walking campaign in Japan</p>
+        </div>
+      </a>
+
+      <a href="#project-detail-02" class="project-card project-small">
+        <div class="project-image">
+          <video
+            class="project-02-video"
+            data-src="./assets/project-02.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+        </div>
+        <div class="project-text">
+          <h3>Safety on Egg</h3>
+          <p>Hand washing campaign after touching eggs</p>
+        </div>
+      </a>
+
+      <a href="#project-detail-03" class="project-card project-medium">
+        <div class="project-image">
+          <video
+            data-src="./assets/project-03.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+        </div>
+        <div class="project-text">
+          <h3>Reborn Swoosh</h3>
+          <p>The new symbol for breast cancer awareness</p>
+        </div>
+      </a>
+
+      <a href="#project-detail-04" class="project-card project-full">
+        <div class="project-image">
+          <img src="./assets/project-04.webp" alt="Remarkable Sign" />
+        </div>
+        <div class="project-text">
+          <h3>Remarkable Sign</h3>
+          <p>Endangered language preservation campaign for a new generation</p>
+        </div>
+      </a>
+
+    </section>
+
+    <section class="wip-section content-section">
+      <h2>
+        Work in Process,<br>
+        Always.
+      </h2>
+
+      <div class="wip-grid">
+        <div class="wip-card">
+          <img src="./assets/wip-01.webp" alt="" />
+        </div>
+
+        <div class="wip-card">
+          <img src="./assets/wip-02.webp" alt="" />
+        </div>
+
+        <div class="wip-card">
+          <img src="./assets/wip-03.webp" alt="" />
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PROJECTS PAGE -->
+  <main id="projects" class="page projects-page">
+
+    <section class="projects-title-section">
+      <h1 class="projects-title">Projects</h1>
+    </section>
+
+    <section class="project-list-section content-section">
+
+      <div class="project-list-line"></div>
+
+      <div class="project-list-grid">
+
+        <a href="#project-detail-01" class="project-list-card">
+          <div class="project-list-image">
+            <img src="./assets/invisible_thum.webp" alt="Invisible Line" />
+          </div>
+          <div class="project-text">
+            <h3>Invisible Line</h3>
+            <p>Bear encounter prevention walking campaign in Japan</p>
+          </div>
+        </a>
+
+        <a href="#project-detail-02" class="project-list-card">
+          <div class="project-list-image">
+            <img src="./assets/safety_thum.webp" alt="Safety on Egg" />
+          </div>
+          <div class="project-text">
+            <h3>Safety on Egg</h3>
+            <p>Hand washing campaign after touching eggs</p>
+          </div>
+        </a>
+
+        <a href="#project-detail-05" class="project-list-card">
+          <div class="project-list-image">
+            <img src="./assets/fruit_thum.webp" alt="Fruit Picker Bag" />
+          </div>
+          <div class="project-text">
+            <h3>Fruit Picker Bag</h3>
+            <p>Fruit-picking assistance campaign for red-green color blindness</p>
+          </div>
+        </a>
+
+        <a href="#project-detail-03" class="project-list-card">
+          <div class="project-list-image">
+            <img src="./assets/reborn_thum.webp" alt="Reborn Swoosh" />
+          </div>
+          <div class="project-text">
+            <h3>Reborn Swoosh</h3>
+            <p>The new symbol for breast cancer awareness</p>
+          </div>
+        </a>
+
+        <a href="#project-detail-06" class="project-list-card">
+          <div class="project-list-image">
+            <img src="./assets/michelin_thum.webp" alt="The Michelin Wheel Guide" />
+          </div>
+          <div class="project-text">
+            <h3>The Michelin Wheel Guide</h3>
+            <p>The Michelin Guide barrier-free campaign</p>
+          </div>
+        </a>
+
+        <a href="#project-detail-04" class="project-list-card">
+          <div class="project-list-image">
+            <img src="./assets/remarkable_thum.webp" alt="Remarkable Sign" />
+          </div>
+          <div class="project-text">
+            <h3>Remarkable Sign</h3>
+            <p>Endangered language preservation campaign for a new generation</p>
+          </div>
+        </a>
+
+        <a href="#project-detail-07" class="project-list-card">
+          <div class="project-list-image">
+            <img src="./assets/polluted_thum.webp" alt="Polluted mark" />
+          </div>
+          <div class="project-text">
+            <h3>Polluted mark</h3>
+            <p>A new watermark protecting the rights of the earth</p>
+          </div>
+        </a>
+
+        <a href="#project-detail-08" class="project-list-card">
+          <div class="project-list-image">
+            <img src="./assets/maxim_thum.webp" alt="Strike Maxim Gold" />
+          </div>
+          <div class="project-text">
+            <h3>Strike Maxim Gold</h3>
+            <p>A campaign that redefines coffee mix for young consumers</p>
+          </div>
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- INFORMATION PAGE -->
+  <main id="information" class="page information-page">
+
+    <section class="info-intro-section">
+      <h1 class="intro-text js-reveal-text">
+        The best ideas are the ones that never stop moving. Because change is a living force, so we are always W.I.P.
+      </h1>
+    </section>
+
+    <section class="info-profile-section content-section">
+      <div class="info-profile-single">
+
+        <div class="info-profile-image info-profile-image-single">
+          <img src="./assets/profile-01.webp" alt="Soyeon Yoo" />
+        </div>
+
+        <div class="info-profile-line"></div>
+
+        <div class="info-cv-grid">
+          <div class="info-cv-label">
+            <h3>CV</h3>
+          </div>
+
+          <div class="info-profile-name">
+            <h3>Soyeon Yoo</h3>
+            <p>Art Director</p>
+          </div>
+
+          <div class="info-profile-detail">
+            <div class="info-career">
+              <p>
+                2021.02-Present<br>
+                Visual Communication Design<br>
+                SeoulTech University
+              </p>
+
+              <p>
+                2025.08-2025.09<br>
+                TBWA Intern
+              </p>
+
+              <p>
+                2024.11-2025.05<br>
+                Publicis Groupe Intern
+              </p>
+            </div>
+
+            <div class="info-contact">
+              <p>
+                dbthdus1919@gmail.com<br>
+                +82 10-6889-6036<br>
+                <a class="info-link" href="https://www.linkedin.com/in/soyeon-yoo-a59b962ba?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer">Linkedin</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-recognition-section content-section">
+      <div class="info-recognition-line"></div>
+
+      <div class="info-recognition-grid">
+        <div class="info-recognition-title">
+          <h3>Recognition</h3>
+        </div>
+
+        <div class="info-recognition-content">
+          <div class="info-award-group">
+            <h4>2026</h4>
+            <p>
+              Clio Awards <span>Bronze x 2</span><br>
+              Clio Health Awards <span>Shortlist</span><br>
+              Young Ones ADC <span>Bronze</span><br>
+              Young Ones ADC <span>Merit x 5</span><br>
+              Andy Award <span>Gold</span>
+            </p>
+          </div>
+
+          <div class="info-award-group">
+            <h4>2025</h4>
+            <p>
+              Andy Award <span>Finalist</span>
+            </p>
+          </div>
+
+          <div class="info-award-group">
+            <h4>2024</h4>
+            <p>
+              Clio Awards <span>Bronze x 2</span><br>
+              New York Festival <span>Silver</span><br>
+              Young Ones ADC <span>Bronze</span><br>
+              Young Ones ADC <span>Merit x 2</span><br>
+              New York Festival <span>Finalist x 2</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PROJECT DETAIL 01 : INVISIBLE LINE -->
+  <main id="project-detail-01" class="page detail-page">
+
+    <section class="detail-title-section">
+      <h1 class="detail-title">
+        <span class="detail-title-main">Invisible Line</span>
+        <span class="detail-title-sub">Scented Bear Territory</span>
+      </h1>
+    </section>
+
+    <section class="detail-content content-section">
+
+      <div class="detail-info-grid">
+        <div class="detail-info-item">
+          <h4>Client</h4>
+          <p>Montbell</p>
+        </div>
+
+        <div class="detail-info-item">
+          <h4>Year</h4>
+          <p>2026</p>
+        </div>
+
+        <div class="detail-info-item detail-info-recognition">
+          <h4>Recognition</h4>
+          <p>
+            Clio Awards 2026 <span>Bronze x 2</span><br>
+            Young Ones ADC 2026 <span>Bronze</span><br>
+            Young Ones ADC 2026 <span>Merit x 2</span><br>
+            Andy Awards 2026 <span>Gold</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="detail-line"></div>
+
+      <div class="detail-video-box youtube-poster-box" data-youtube-id="7bsMUfSkaio">
+        <img
+          src="./assets/invisible-poster.webp"
+          alt="Polluted Mark Case Film"
+          loading="lazy"
+        />
+
+        <button class="youtube-play-button" type="button" aria-label="Play video">
+          <span class="play-triangle"></span>
+        </button>
+      </div>
+
+      <div class="detail-text-grid">
+        <div class="detail-text-box">
+          <h4>The Background</h4>
+          <p>
+            Bear encounters in Japan's mountain borders have surged, causing casualties. Existing measures—warnings and lethal control—fail to protect both humans and wildlife. Since bears navigate through scent and instinctively avoid other bears' footprints, we propose a new method of coexistence using this instinct.
+          </p>
+        </div>
+
+        <div class="detail-text-box">
+          <h4>The Resolution</h4>
+          <p>
+            Partnering with Montbell, we created 'Invisible Line', a biodegradable shoe cover. As people walk, it releases a synthesized bear paw scent. To humans, it’s just another step, but to bears, it marks an occupied territory they won't cross, safely preventing human-bear encounters before they happen.
+          </p>
+        </div>
+      </div>
+
+      <!-- b video + image -->
+        <div class="gallery-row gallery-b">
+          <div>
+            <video
+              data-src="./assets/invisible-02.mp4"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="none"
+            ></video>
+          </div>
+
+          <div>
+            <img src="./assets/invisible-03.webp" alt="" />
+          </div>
+        </div>
+
+      
+        <div class="gallery-row gallery-a">
+          <img src="./assets/invisible-04.webp" alt="" />
+        </div>
+
+        <!-- a video -->
+        <div class="gallery-row gallery-a">
+          <video
+            data-src="./assets/invisible-05.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+        </div>
+
+        <div class="gallery-row gallery-a">
+          <video
+            data-src="./assets/invisible-06.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+        </div>
+
+        <div class="gallery-row gallery-b">
+          <div>
+            <video
+              data-src="./assets/invisible-07.mp4"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="none"
+            ></video>
+          </div>
+
+          <div>
+            <img src="./assets/invisible-08.webp" alt="" />
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-nav">
+        <div class="detail-nav-label">Next Work:</div>
+        <a href="#project-detail-02" class="detail-nav-title">Safety on Eggs</a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- PROJECT DETAIL 02 -->
+  <main id="project-detail-02" class="page detail-page">
+
+    <section class="detail-title-section">
+      <h1 class="detail-title">
+        <span class="detail-title-main">Safety On Egg</span>
+        <span class="detail-title-sub">For Cleaner & Healthier Meal</span>
+      </h1>
+    </section>
+
+    <section class="detail-content content-section">
+
+      <div class="detail-info-grid">
+        <div class="detail-info-item">
+          <h4>Client</h4>
+          <p>Harim</p>
+        </div>
+
+        <div class="detail-info-item">
+          <h4>Year</h4>
+          <p>2024</p>
+        </div>
+
+        <div class="detail-info-item detail-info-recognition">
+          <h4>Recognition</h4>
+          <p>
+            Clio Awards 2024 <span>Bronze x 2</span><br>
+            Young Ones ADC 2024 <span>Merit</span><br>
+            New York Festival 2024 <span>Finalist</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="detail-line"></div>
+
+      <div class="detail-video-box youtube-poster-box" data-youtube-id="7rJbKXDEgoo">
+        <img
+          src="./assets/harim-poster.webp"
+          alt="Polluted Mark Case Film"
+          loading="lazy"
+        />
+
+        <button class="youtube-play-button" type="button" aria-label="Play video">
+          <span class="play-triangle"></span>
+        </button>
+      </div>
+
+      <div class="detail-text-grid">
+        <div class="detail-text-box">
+          <h4>The Background</h4>
+          <p>
+            According to MOHW Korea, eggs caused 6,838 salmonella food poisoning cases over five years, even leading to fatalities in 2022. While washing hands after handling eggs easily prevents this infection, most consumers completely forget this crucial step in the kitchen.
+        </div>
+
+        <div class="detail-text-box">
+          <h4>The Resolution</h4>
+          <p>
+          In partnership with 'Harim', we used water-soluble ink on eggs where hands touch most when cracking them. The ink stains the user's hands instantly. To remove the ink, they must wash their hands, naturally eliminating the invisible salmonella and building a healthy habit.
+          </p>
+        </div>
+      </div>
+
+      <div class="detail-gallery harim-gallery">
+
+          <!-- a -->
+          <div class="gallery-row gallery-a">
+            <img src="./assets/harim-01.webp" alt="" />
+          </div>
+
+          <!-- b video + video -->
+          <div class="gallery-row gallery-b">
+            <div>
+              <video
+                data-src="./assets/harim-02.mp4"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="none"
+              ></video>
+            </div>
+
+            <div>
+              <video
+                data-src="./assets/harim-03.mp4"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="none"
+              ></video>
+            </div>
+          </div>
+
+          <!-- a -->
+          <div class="gallery-row gallery-a">
+            <img src="./assets/harim-04.webp" alt="" />
+          </div>
+
+          <!-- b -->
+          <div class="gallery-row gallery-b">
+            <div>
+              <video
+                data-src="./assets/harim-05.mp4"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="none"
+              ></video>
+            </div>
+
+            <div>
+              <video
+                data-src="./assets/harim-06.mp4"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="none"
+              ></video>
+            </div>
+          </div>
+
+          <!-- a -->
+          <div class="gallery-row gallery-a">
+            <img src="./assets/harim-07.webp" alt="" />
+          </div>
+
+          <!-- a -->
+          <div class="gallery-row gallery-a">
+            <img src="./assets/harim-08.webp" alt="" />
+          </div>
+
+        </div>
+
+<div class="detail-nav">
+  <div class="detail-nav-label">Next Work:</div>
+  <a href="#project-detail-05" class="detail-nav-title">Fruit Picker</a>
+</div>
+
+    </section>
+
+  </main>
+
+  <!-- PROJECT DETAIL 03 -->
+  <main id="project-detail-03" class="page detail-page">
+
+     <section class="detail-title-section">
+      <h1 class="detail-title">
+        <span class="detail-title-main">Reborn Swoosh</span>
+        <span class="detail-title-sub">Mark of the Reborn</span>
+      </h1>
+    </section>
+
+    <section class="detail-content content-section">
+
+      <div class="detail-info-grid">
+        <div class="detail-info-item">
+          <h4>Client</h4>
+          <p>Nike</p>
+        </div>
+
+        <div class="detail-info-item">
+          <h4>Year</h4>
+          <p>2026</p>
+        </div>
+
+        <div class="detail-info-item detail-info-recognition">
+          <h4>Recognition</h4>
+          <p>
+            Clio Health Awards 2026 <span>Shortlist</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="detail-line"></div>
+
+      <div class="detail-video-box youtube-poster-box" data-youtube-id="lwZr7Qq8EUY">
+        <img
+          src="./assets/Reborn_poster.webp"
+          alt="Polluted Mark Case Film"
+          loading="lazy"
+        />
+
+        <button class="youtube-play-button" type="button" aria-label="Play video">
+          <span class="play-triangle"></span>
+        </button>
+      </div>
+
+      <div class="detail-text-grid">
+        <div class="detail-text-box">
+          <h4>The Background</h4>
+          <p>
+            Breast cancer has long been represented by the pink ribbon, which often idealizes femininity. However, mastectomy leaves a real, visible scar—a physical record of survival and ongoing life. Current symbols fail to represent this raw reality, calling for a truer symbol of courage and recovery.
+          </p>
+        </div>
+
+        <div class="detail-text-box">
+          <h4>The Resolution</h4>
+          <p> 
+            Nike turns mastectomy scars into a new Swoosh, a symbol reflecting the reality of continuing life. By transforming this personal trace into a shared symbol of moving forward, Nike supports survivors with adaptive products, empowering patients and reshaping how their reality is seen.</p>
+        </div>
+      </div>
+
+  <div class="detail-gallery reborn-gallery">
+
+  <!-- a -->
+  <div class="gallery-row gallery-a">
+    <video
+      data-src="./assets/reborn_01.mp4"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="none"
+    ></video>
+  </div>
+
+  <!-- b -->
+  <div class="gallery-row gallery-b">
+    <div>
+      <img src="./assets/reborn_02.webp" alt="" />
+    </div>
+
+    <div>
+      <video
+        data-src="./assets/reborn_03.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="none"
+      ></video>
+    </div>
+  </div>
+
+  <!-- a -->
+  <div class="gallery-row gallery-a">
+    <img src="./assets/reborn_04.webp" alt="" />
+  </div>
+
+  <!-- b -->
+  <div class="gallery-row gallery-b">
+    <div>
+      <video
+        data-src="./assets/reborn_05.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="none"
+      ></video>
+    </div>
+
+    <div>
+      <img src="./assets/reborn_06.webp" alt="" />
+    </div>
+  </div>
+
+  <!-- a -->
+  <div class="gallery-row gallery-a">
+    <video
+      data-src="./assets/reborn_07.mp4"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="none"
+    ></video>
+  </div>
+
+  <!-- a -->
+  <div class="gallery-row gallery-a">
+    <img src="./assets/reborn_08.webp" alt="" />
+  </div>
+
+</div>
+
+<div class="detail-nav">
+  <div class="detail-nav-label">Next Work:</div>
+<a href="#project-detail-06" class="detail-nav-title detail-nav-title-michelin">
+  The Michelin Wheel Guide
+</a>
+</div>
+
+    </section>
+
+  </main>
+
+  <!-- PROJECT DETAIL 04 -->
+  <main id="project-detail-04" class="page detail-page">
+
+    <section class="detail-title-section">
+      <h1 class="detail-title">
+        <span class="detail-title-main">Remarkable Sign</span>
+        <span class="detail-title-sub">Keep Languages Alive</span>
+      </h1>
+    </section>
+
+    <section class="detail-content content-section">
+
+      <div class="detail-info-grid">
+        <div class="detail-info-item">
+          <h4>Client</h4>
+          <p>Canva</p>
+        </div>
+
+        <div class="detail-info-item">
+          <h4>Year</h4>
+          <p>2026</p>
+        </div>
+
+        <div class="detail-info-item detail-info-recognition">
+          <h4>Recognition</h4>
+          <p>
+            Young Ones ADC 2026 <span>Merit x 2</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="detail-line"></div>
+
+      <div class="detail-video-box youtube-poster-box" data-youtube-id="GaGnJ0DtilE">
+        <img
+          src="./assets/Remarkable-poster.webp"
+          alt="Polluted Mark Case Film"
+          loading="lazy"
+        />
+
+        <button class="youtube-play-button" type="button" aria-label="Play video">
+          <span class="play-triangle"></span>
+        </button>
+      </div>
+
+      <div class="detail-text-grid">
+        <div class="detail-text-box">
+          <h4>The Background</h4>
+          <p>
+            Over 40% of the world’s 7,000 languages are endangered, yet preservation stays isolated in archives. To survive, languages must enter today's culture. Since Gen Z defines culture through self-expression and customization, embedding these languages into their personal marks keeps them alive.
+          </p>
+        </div>
+
+        <div class="detail-text-box">
+          <h4>The Resolution</h4>
+          <p>
+           We treated merch as an extended brand canvas, building a strategy and design system that emphasizes quality, craft, and intentional brand application — letting materials and construction speak for themselves.
+          </p>
+        </div>
+      </div>
+
+      <div class="detail-gallery remarkable-gallery">
+
+  <!-- a -->
+  <div class="gallery-row gallery-a">
+    <img src="./assets/remarkable-01.webp" alt="" />
+  </div>
+
+  <!-- b -->
+  <div class="gallery-row gallery-b">
+    <div>
+            <video
+              data-src="./assets/remarkable-02.mp4"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="none"
+            ></video>
+    </div>
+    <div>
+            <video
+              data-src="./assets/remarkable-03.mp4"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="none"
+            ></video>
+    </div>
+  </div>
+
+ <!-- a video -->
+        <div class="gallery-row gallery-a">
+          <video
+            data-src="./assets/remarkable-04.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+        </div>
+
+  <!-- a -->
+  <div class="gallery-row gallery-a">
+    <img src="./assets/remarkable-05.webp" alt="" />
+  </div>
+
+  <!-- b -->
+  <div class="gallery-row gallery-b">
+    <div>
+      <img src="./assets/remarkable-06.webp" alt="" />
+    </div>
+    <div>
+      <img src="./assets/remarkable-07.webp" alt="" />
+    </div>
+  </div>
+
+        <!-- a video -->
+        <div class="gallery-row gallery-a">
+          <video
+            data-src="./assets/remarkable-08.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+        </div>
+
+</div>
+
+<div class="detail-nav">
+  <div class="detail-nav-label">Next Work:</div>
+  <a href="#project-detail-07" class="detail-nav-title">Polluted Mark</a>
+</div>
+
+    </section>
+
+    
+
+  </main>
+
+  <!-- PROJECT DETAIL 05 -->
+  <main id="project-detail-05" class="page detail-page">
+
+    <section class="detail-title-section">
+      <h1 class="detail-title">
+        <span class="detail-title-main">Fruit Picker Bag</span>
+        <span class="detail-title-sub">See Ripeness, Not Color</span>
+      </h1>
+    </section>
+
+    <section class="detail-content content-section">
+
+      <div class="detail-info-grid">
+        <div class="detail-info-item">
+          <h4>Client</h4>
+          <p>Walmart</p>
+        </div>
+
+        <div class="detail-info-item">
+          <h4>Year</h4>
+          <p>2024</p>
+        </div>
+
+        <div class="detail-info-item detail-info-recognition">
+          <h4>Recognition</h4>
+          <p>
+            New York Festival 2024 <span>Silver</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="detail-line"></div>
+
+      <div class="detail-video-box youtube-poster-box" data-youtube-id="ngzttKeK8_8">
+        <img
+          src="./assets/fruit-poster.webp"
+          alt="Polluted Mark Case Film"
+          loading="lazy"
+        />
+
+        <button class="youtube-play-button" type="button" aria-label="Play video">
+          <span class="play-triangle"></span>
+        </button>
+      </div>
+
+      <div class="detail-text-grid">
+        <div class="detail-text-box">
+          <h4>The Background</h4>
+          <p>
+            Worldwide, 8% of the population suffers from red-green color blindness, making it difficult to distinguish between green and red. Because of this, even the simple, everyday task of selecting ripe fruit at the supermarket becomes a frustrating challenge for them.
+          </p>
+        </div>
+
+        <div class="detail-text-box">
+          <h4>The Resolution</h4>
+          <p>
+            Partnering with Walmart, we made shopping bags using transparent blue film. Applying light transmission, the blue film cancels out red wavelengths. By shifting the focus from color to value, ripe fruits look darker than unripe ones, letting colorblind users easily choose ripe fruits.
+          </p>
+        </div>
+      </div>
+<div class="detail-gallery fruit-picker-gallery">
+
+  <!-- a -->
+  <div class="gallery-row gallery-a">
+    <img src="./assets/fruit-picker-01.webp" alt="" />
+  </div>
+
+  <!-- b -->
+  <div class="gallery-row gallery-b">
+    <div>
+      <video
+        data-src="./assets/fruit-picker-02.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="none"
+      ></video>
+    </div>
+
+    <div>
+      <img src="./assets/fruit-picker-03.webp" alt="" />
+    </div>
+  </div>
+
+  <!-- b -->
+  <div class="gallery-row gallery-b">
+    <div>
+      <video
+        data-src="./assets/fruit-picker-04.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="none"
+      ></video>
+    </div>
+
+    <div>
+      <img src="./assets/fruit-picker-05.webp" alt="" />
+    </div>
+  </div>
+
+  <!-- a -->
+  <div class="gallery-row gallery-a">
+    <video
+      data-src="./assets/fruit-picker-06.mp4"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="none"
+    ></video>
+  </div>
+
+  <!-- b -->
+  <div class="gallery-row gallery-b">
+    <div>
+      <img src="./assets/fruit-picker-07.webp" alt="" />
+    </div>
+
+    <div>
+      <img src="./assets/fruit-picker-08.webp" alt="" />
+    </div>
+  </div>
+
+  <!-- a -->
+  <div class="gallery-row gallery-a">
+    <img src="./assets/fruit-picker-09.webp" alt="" />
+  </div>
+
+</div>
+
+<div class="detail-nav">
+  <div class="detail-nav-label">Next Work:</div>
+  <a href="#project-detail-03" class="detail-nav-title">Reborn Swoosh</a>
+</div>
+
+
+    </section>
+
+  </main>
+
+  <!-- PROJECT DETAIL 06 -->
+  <main id="project-detail-06" class="page detail-page">
+
+    <section class="detail-title-section">
+      <h1 class="detail-title">
+        <span class="detail-title-main">The Michelin Guide</span>
+        <span class="detail-title-sub">Guiding Every Wheel</span>
+      </h1>
+    </section>
+
+    <section class="detail-content content-section">
+
+      <div class="detail-info-grid">
+        <div class="detail-info-item">
+          <h4>Client</h4>
+          <p>Michelin</p>
+        </div>
+
+        <div class="detail-info-item">
+          <h4>Year</h4>
+          <p>2026</p>
+        </div>
+
+        <div class="detail-info-item detail-info-recognition">
+          <h4>Recognition</h4>
+          <p>
+            Young Ones ADC 2026 <span>Merit x 2</span> <br>
+            Andy Awards 2026 <span>Finalist</span>
+
+          </p>
+        </div>
+      </div>
+
+      <div class="detail-line"></div>
+
+      <div class="detail-video-box youtube-poster-box" data-youtube-id="Do52ogCsey8">
+        <img
+          src="./assets/michelin-poster.webp"
+          alt="Polluted Mark Case Film"
+          loading="lazy"
+        />
+
+        <button class="youtube-play-button" type="button" aria-label="Play video">
+          <span class="play-triangle"></span>
+        </button>
+      </div>
+
+      <div class="detail-text-grid">
+        <div class="detail-text-box">
+          <h4>The Background</h4>
+          <p>
+           Dining out creates meaningful experiences, but for wheelchair users, entrances are often blocked by steps. Among 16,500 Michelin-listed restaurants worldwide, two out of three are inaccessible by wheelchair. Even in the world’s top food guide, dining is not universal.
+          </p>
+        </div>
+
+        <div class="detail-text-box">
+          <h4>The Resolution</h4>
+          <p>
+           Michelin installs free, upcycled ramps made from recycled tires at inaccessible listed restaurants. These venues receive a new accessibility mark: Michelin Wheel. Listed in the Michelin Guide app and Google Maps, this evolves Michelin from rating taste to expanding who can reach great food.
+          </p>
+        </div>
+      </div>
+
+      <div class="detail-gallery michelin-gallery">
+
+  <!-- a -->
+  <div class="gallery-row gallery-a">
+    <img src="./assets/michelin-01.webp" alt="" />
+  </div>
+
+  <!-- b -->
+  <div class="gallery-row gallery-b">
+    <div>
+      <video
+        data-src="./assets/michelin-02.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="none"
+      ></video>
+    </div>
+
+    <div>
+      <video
+        data-src="./assets/michelin-03.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="none"
+      ></video>
+    </div>
+  </div>
+
+  <!-- a -->
+  <div class="gallery-row gallery-a">
+    <video
+      data-src="./assets/michelin-04.mp4"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="none"
+    ></video>
+  </div>
+
+  <!-- a -->
+  <div class="gallery-row gallery-a">
+    <img src="./assets/michelin-05.webp" alt="" />
+  </div>
+
+  <!-- b -->
+  <div class="gallery-row gallery-b">
+    <div>
+      <video
+        data-src="./assets/michelin-06.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="none"
+      ></video>
+    </div>
+    <div>
+      <img src="./assets/michelin-07.webp" alt="" />
+    </div>
+  </div>
+
+  <!-- a -->
+  <div class="gallery-row gallery-a">
+    <img src="./assets/michelin-08.webp" alt="" />
+  </div>
+
+</div>
+<div class="detail-nav">
+  <div class="detail-nav-label">Next Work:</div>
+  <a href="#project-detail-04" class="detail-nav-title">Re:markable Sign</a>
+</div>
+
+    </section>
+
+  </main>
+
+  <!-- PROJECT DETAIL 07 -->
+  <main id="project-detail-07" class="page detail-page">
+
+    <section class="detail-title-section">
+      <h1 class="detail-title">
+        <span class="detail-title-main">Polluted Mark</span>
+        <span class="detail-title-sub">Clear the Mark for Rights</span>
+      </h1>
+    </section>
+
+    <section class="detail-content content-section">
+
+      <div class="detail-info-grid">
+        <div class="detail-info-item">
+          <h4>Client</h4>
+          <p>Adobe Stock x WWF</p>
+        </div>
+
+        <div class="detail-info-item">
+          <h4>Year</h4>
+          <p>2024</p>
+        </div>
+
+        <div class="detail-info-item detail-info-recognition">
+          <h4>Recognition</h4>
+          <p>
+            Young Ones ADC 2024 <span>Bronze</span><br>
+            Young Ones ADC 2024 <span>Merint</span><br>
+            New York Festival 2024 <span>Finalist</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="detail-line"></div>
+
+      <div class="detail-video-box youtube-poster-box" data-youtube-id="PJHQGUPy3Nc">
+        <img
+          src="./assets/polluted-poster.webp"
+          alt="Polluted Mark Case Film"
+          loading="lazy"
+        />
+
+        <button class="youtube-play-button" type="button" aria-label="Play video">
+          <span class="play-triangle"></span>
+        </button>
+      </div>
+
+      <div class="detail-text-grid">
+        <div class="detail-text-box">
+          <h4>The Background</h4>
+          <p>
+            In photography, human rights are protected by watermarks, but the true subjects—animals—lack basic rights protection, including a clean habitat. According to WWF, over a million marine animals suffer daily from ocean pollution, completely trapped in our plastic waste.
+          </p>
+        </div>
+
+        <div class="detail-text-box">
+          <h4>The Resolution</h4>
+          <p>
+            Partnering Adobe Stock with WWF, we introduced a trash-shaped watermark. When searching for marine animals, images appear trapped in it. To remove this 'Polluted Mark' and download, users must sign the marine protection campaign, directly protecting the rights of the animals—the true subjects.
+          </p>
+        </div>
+      </div>
+
+      <div class="detail-gallery polluted-gallery">
+
+  <!-- a -->
+  <div class="gallery-row gallery-a">
+    <video
+      data-src="./assets/polluted-01.mp4"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="none"
+    ></video>
+  </div>
+
+  <!-- b -->
+  <div class="gallery-row gallery-b">
+    <div>
+      <video
+        class="scale-in-video"
+        data-src="./assets/polluted-02.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="none"
+      ></video>
+    </div>
+
+    <div>
+      <video
+        class="scale-in-video"
+        data-src="./assets/polluted-03.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="none"
+      ></video>
+    </div>
+  </div>
+
+  <!-- a -->
+  <div class="gallery-row gallery-a">
+    <video
+      data-src="./assets/polluted-04.mp4"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="none"
+    ></video>
+  </div>
+
+  <!-- a -->
+  <div class="gallery-row gallery-a">
+    <img src="./assets/polluted-05.webp" alt="" />
+  </div>
+
+  <!-- b -->
+  <div class="gallery-row gallery-b">
+    <div>
+      <img src="./assets/polluted-06.webp" alt="" />
+    </div>
+    <div>
+      <video
+        data-src="./assets/polluted-07.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="none"
+      ></video>
+    </div>
+  </div>
+
+</div>
+
+<div class="detail-nav">
+  <div class="detail-nav-label">Next Work:</div>
+  <a href="#project-detail-08" class="detail-nav-title">Strike Maxim Gold</a>
+</div>
+
+    </section>
+
+  </main>
+
+    <!-- PROJECT DETAIL 08 -->
+  <main id="project-detail-08" class="page detail-page">
+
+    <section class="detail-title-section">
+      <h1 class="detail-title">
+        <span class="detail-title-main">Strike Maxim Gold</span>
+        <span class="detail-title-sub">The Journey to Golden Taste</span>
+      </h1>
+    </section>
+
+    <section class="detail-content content-section">
+
+      <div class="detail-info-grid">
+        <div class="detail-info-item">
+          <h4>Client</h4>
+          <p>Maxim Supreme Gold</p>
+        </div>
+
+        <div class="detail-info-item">
+          <h4>Year</h4>
+          <p>2026</p>
+        </div>
+
+        <div class="detail-info-item detail-info-recognition">
+          <h4>Recognition</h4>
+          <p>
+            Cheil Idea Festival 2025 <span>Finalist</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="detail-line"></div>
+
+      <div class="detail-video-box youtube-poster-box" data-youtube-id="8PI4ivsw0Hg">
+        <img
+          src="./assets/maxim-poster.webp"
+          alt="Strike Maxim Gold Case Film"
+          loading="lazy"
+        />
+
+        <button class="youtube-play-button" type="button" aria-label="Play video">
+          <span class="play-triangle"></span>
+        </button>
+      </div>
+
+      <div class="detail-text-grid">
+        <div class="detail-text-box">
+          <h4>The Background</h4>
+          <p>
+            For the 2030 generation, who are less familiar with coffee mix, Maxim Supreme Gold needs to go beyond its classic brand image and create a more trendy first experience. By doing so, coffee mix can naturally become associated with Maxim, while Supreme Gold builds a distinct identity of its own.
+
+          </p>
+        </div>
+
+        <div class="detail-text-box">
+          <h4>The Resolution</h4>
+          <p>
+           Building on Maxim’s No.1 brand identity, we propose a treasure hunter–themed storytelling ad for the 2030 target. Supreme Gold’s rich and smooth taste is portrayed as the ultimate treasure, while the copy “Strike Maxim Gold!” captures the joy of discovery and leaves a memorable impression.
+          </p>
+        </div>
+      </div>
+
+      <div class="detail-gallery maxim-gallery">
+
+        <!-- a motion -->
+        <div class="gallery-row gallery-a">
+          <video
+            data-src="./assets/maxim-01.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+        </div>
+
+        <!-- a image -->
+        <div class="gallery-row gallery-a">
+          <img src="./assets/maxim-02.webp" alt="" />
+        </div>
+
+        <!-- b image + image -->
+        <div class="gallery-row gallery-b">
+          <div>
+            <img src="./assets/maxim-03.webp" alt="" />
+          </div>
+
+          <div>
+            <img src="./assets/maxim-04.webp" alt="" />
+          </div>
+        </div>
+
+        <!-- a motion -->
+        <div class="gallery-row gallery-a">
+          <video
+            data-src="./assets/maxim-05.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="none"
+          ></video>
+        </div>
+
+        <!-- b image + image -->
+        <div class="gallery-row gallery-b">
+          <div>
+            <img src="./assets/maxim-06.webp" alt="" />
+          </div>
+
+          <div>
+            <img src="./assets/maxim-07.webp" alt="" />
+          </div>
+        </div>
+
+        <!-- a image -->
+        <div class="gallery-row gallery-a">
+          <img src="./assets/maxim-08.webp" alt="" />
+        </div>
+
+      </div>
+
+      <div class="detail-nav">
+        <div class="detail-nav-label">Next Work:</div>
+        <a href="#project-detail-01" class="detail-nav-title">Invisible Line</a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-big">
+      <img src="./assets/footer-logo.svg" alt="S/S" />
+    </div>
+
+    <div class="footer-line"></div>
+
+    <div class="footer-bottom">
+      <a 
+        href="https://mail.google.com/mail/?view=cm&fs=1&to=alwayss.w.i.p@gmail.com"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Contact us
+      </a>
+      <span>©2026</span>
+    </div>
+
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
